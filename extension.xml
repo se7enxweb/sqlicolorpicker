@@ -3,6 +3,7 @@
 	<metadata>
 		<name>SQLI ColorPicker</name>
 		<version>1.0</version>
+		<status>approved</status>
 		<copyright>Copyright © 2010 Christophe Laforet - SQLi Agency</copyright>
 		<license>GNU General Public License v2.0</license>
 		<info_url>http://projects.ez.no/sqlicolorpicker</info_url>
