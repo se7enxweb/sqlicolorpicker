@@ -1,6 +1,6 @@
 {
-    "name": "opencontent/sqlicolorpicker-ls",
-    "description": "Opencontent Color Picker",
+    "name": "se7enxweb/sqlicolorpicker",
+    "description": "An Exponential datatype that lets editors pick a color with a color picker.",
     "type": "exponential-extension",
     "authors": [        
         {

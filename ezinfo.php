@@ -17,7 +17,7 @@ class sqlicolorpickerInfo
     {
         return array(
             'Name'            => 'SQLI ColorPicker',
-            'Version'         => '1.0',
+            'Version'         => '1.1',
             'Official status'         => 'Approved',
             'Copyright'       => 'Copyright © 2010 Christophe Laforêt - SQLi Agency',
             'License'         => 'GNU General Public License v2.0',
